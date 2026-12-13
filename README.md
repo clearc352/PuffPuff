@@ -56,3 +56,7 @@ open .build/local/PuffPuffRawProbe.app
 PuffPuff 自主开发的代码采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`），不含后续版本。
 
 代码许可不授予河豚模型、贴图、图标或演示图片与视频的再分发权。使用这些素材前，请另行确认相应授权。第三方依赖遵循各自的许可证。
+
+## 致谢
+
+感谢 [LINUX DO](https://linux.do/) 社区的支持。
