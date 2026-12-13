@@ -1,0 +1,3 @@
+import PuffPuffApp
+
+launchPuffPuff()

@@ -1,0 +1,33 @@
+.DS_Store
+.build/
+.swiftpm/
+
+# Local development data, task histories and machine-specific configuration
+/.trellis/
+/.codex/
+/.agents/
+/AGENTS.md
+/archives/
+__pycache__/
+*.py[cod]
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.app/
+*.dSYM/
+*.log
+
+# Keep authoring files private; builds use model/PufferRuntime.usdz.
+/model/*.glb
+/model/*.blend
+/model/*.blend[0-9]*
+/scripts/refine-puffer-model.py
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
